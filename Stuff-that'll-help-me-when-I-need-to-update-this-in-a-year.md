@@ -28,7 +28,7 @@ ubuntu@ip-172-26-0-79:/$ pm2 info phoenix
 │ exec mode         │ fork_mode                                │
 │ node.js version   │ N/A                                      │
 │ node env          │ N/A                                      │
-│ watch & reload    │ ✘                                        │
+│ watch & reload    │ X                                        │
 │ unstable restarts │ 0                                        │
 │ created at        │ 2020-04-26T21:44:34.865Z                 │
 └───────────────────┴──────────────────────────────────────────┘
