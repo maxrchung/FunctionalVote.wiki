@@ -1,7 +1,13 @@
-# Start up frontend development
+# Start up development frontend
 ```bash
 cd frontend
 npm run start
+```
+
+# Start up development backend
+```bash
+cd backend
+mix phx.server 
 ```
 
 # PM2 Info
