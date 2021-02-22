@@ -1,0 +1,35 @@
+# Start up frontend development
+```bash
+cd frontend
+npm run start
+```
+
+# PM2 Info
+
+```
+ubuntu@ip-172-26-0-79:/$ pm2 info phoenix
+ Describing process with id 0 - name phoenix
+┌───────────────────┬──────────────────────────────────────────┐
+│ status            │ online                                   │
+│ name              │ phoenix                                  │
+│ namespace         │ default                                  │
+│ version           │ N/A                                      │
+│ restarts          │ 194                                      │
+│ uptime            │ 10M                                      │
+│ script path       │ /bin/bash                                │
+│ script args       │ -c MIX_ENV=prod mix phx.server           │
+│ error log path    │ /home/ubuntu/.pm2/logs/phoenix-error.log │
+│ out log path      │ /home/ubuntu/.pm2/logs/phoenix-out.log   │
+│ pid path          │ /home/ubuntu/.pm2/pids/phoenix-0.pid     │
+│ interpreter       │ none                                     │
+│ interpreter args  │ N/A                                      │
+│ script id         │ 0                                        │
+│ exec cwd          │ /home/ubuntu/FunctionalVote/backend      │
+│ exec mode         │ fork_mode                                │
+│ node.js version   │ N/A                                      │
+│ node env          │ N/A                                      │
+│ watch & reload    │ ✘                                        │
+│ unstable restarts │ 0                                        │
+│ created at        │ 2020-04-26T21:44:34.865Z                 │
+└───────────────────┴──────────────────────────────────────────┘
+```
