@@ -7,6 +7,7 @@ npm run start
 # Start up development backend
 ```bash
 cd backend
+mix deps.get
 mix phx.server 
 ```
 
