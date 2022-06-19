@@ -16,6 +16,8 @@ mix phx.server
 
 # PM2 Info
 
+- We don't use this anymore since I've dockerized the backend
+
 ```
 ubuntu@ip-172-26-0-79:/$ pm2 info phoenix
  Describing process with id 0 - name phoenix
