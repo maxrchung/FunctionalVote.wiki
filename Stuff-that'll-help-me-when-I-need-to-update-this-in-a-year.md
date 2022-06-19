@@ -1,10 +1,10 @@
 # Start up development frontend
+-  Ran into an issue with OpenSSL compatibility and needed to downgrade Node to 16: https://stackoverflow.com/questions/69665222/node-js-17-0-1-gatsby-error-digital-envelope-routinesunsupported-err-os/71015360#71015360
+
 ```bash
 cd frontend
 npm install
 npm run start
-
-# Ran into an issue with OpenSSL compatibility and needed to downgrade Node to 16: https://stackoverflow.com/questions/69665222/node-js-17-0-1-gatsby-error-digital-envelope-routinesunsupported-err-os/71015360#71015360
 ```
 
 # Start up development backend
@@ -16,7 +16,7 @@ mix phx.server
 
 # PM2 Info
 
-- We don't use this anymore since I've dockerized the backend
+- We don't use this anymore since I've dockerized the backend. Keeping this here for posterity.
 
 ```
 ubuntu@ip-172-26-0-79:/$ pm2 info phoenix
