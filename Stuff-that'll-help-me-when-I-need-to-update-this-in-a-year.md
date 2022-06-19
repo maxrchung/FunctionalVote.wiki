@@ -3,6 +3,8 @@
 cd frontend
 npm install
 npm run start
+
+# Ran into an issue with OpenSSL compatibility and needed to downgrade Node to 16: https://stackoverflow.com/questions/69665222/node-js-17-0-1-gatsby-error-digital-envelope-routinesunsupported-err-os/71015360#71015360
 ```
 
 # Start up development backend
