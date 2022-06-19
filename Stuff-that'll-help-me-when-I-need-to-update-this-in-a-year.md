@@ -1,6 +1,7 @@
 # Start up development frontend
 ```bash
 cd frontend
+npm install
 npm run start
 ```
 
