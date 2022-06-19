@@ -8,9 +8,12 @@ npm run start
 ```
 
 # Start up development backend
+- Ran into issues trying to use Elixir 1.13, sticking to 1.11 used before seems to be fine.
+
 ```bash
 cd backend
 mix deps.get
+mix ecto.create
 mix phx.server 
 ```
 
